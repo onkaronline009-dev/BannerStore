@@ -161,6 +161,7 @@ export default function FarmerForm({
   return (
 
     <div className="farmer-form">
+    
 {/* Farmer ID */}
       <label>Farmer ID</label>
       <input
