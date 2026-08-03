@@ -1,0 +1,30 @@
+.farmer-form{
+    width:380px;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.farmer-form h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.farmer-form label{
+    display:block;
+    margin-top:12px;
+    font-weight:bold;
+}
+
+.farmer-form input,
+.farmer-form textarea,
+.farmer-form select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:15px;
+    box-sizing:border-box;
+}

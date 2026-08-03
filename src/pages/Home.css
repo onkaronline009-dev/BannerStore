@@ -1,0 +1,86 @@
+.home{
+    min-height:100vh;
+    padding:30px;
+
+    background-image:url("../assets/onkar.jpg");
+    background-repeat:no-repeat;
+    background-position:center center;
+    background-size:cover;
+    background-attachment:fixed;
+}
+
+.home h2{
+    text-align:center;
+    margin:25px 0;
+    color:rgb(247,124,24);
+    font-size:35px;
+    text-shadow:2px 2px 5px rgb(199,148,148);
+}
+
+.categories{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+
+    color:rgb(187,13,13);
+    font-size:20px;
+    text-shadow:2px 2px 5px rgb(134,129,129);
+}
+
+.bannerGrid{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:25px;
+    margin-top:30px;
+}
+
+/* ------------------ Tablet ------------------ */
+
+@media (max-width:992px){
+
+    .home{
+        padding:20px;
+        background-size:cover;
+        background-position:center;
+    }
+
+    .home h2{
+        font-size:30px;
+    }
+
+    .categories{
+        gap:15px;
+        font-size:18px;
+    }
+
+}
+
+/* ------------------ Mobile ------------------ */
+
+@media (max-width:768px){
+
+    .home{
+        padding:15px;
+        background-size:cover;
+        background-position:center;
+        background-attachment:scroll;
+    }
+
+    .home h2{
+        font-size:24px;
+    }
+
+    .categories{
+        gap:5px;
+        font-size:15px;
+    }
+
+    .bannerGrid{
+        gap:15px;
+    }
+
+}

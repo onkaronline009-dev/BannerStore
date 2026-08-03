@@ -1,0 +1,19 @@
+.categoryCard{
+
+width:130px;
+
+padding:20px;
+
+background:white;
+
+border-radius:15px;
+
+text-align:center;
+
+font: weight bold 30px;
+
+box-shadow:0 5px 15px #ce2b2b;
+
+cursor:pointer;
+
+}
