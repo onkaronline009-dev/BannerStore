@@ -161,7 +161,7 @@ export default function FarmerForm({
   return (
 
     <div className="farmer-form">
-    
+   
 {/* Farmer ID */}
       <label>Farmer ID</label>
       <input
@@ -187,7 +187,7 @@ export default function FarmerForm({
         onChange={handleChange}
       />
 
-      <h2>Farmer ID Form</h2>
+      
             {/* Photo */}
       <label>Photo</label>
       <input
