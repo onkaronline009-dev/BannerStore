@@ -4,6 +4,7 @@ import Navbar from "../components/Navbar/Navbar";
 import SearchBar from "../components/SearchBar/SearchBar";
 import CategoryCard from "../components/CategoryCard/CategoryCard";
 import BannerCard from "../components/BannerCard/BannerCard";
+import Footer from "../components/Footer/Footer";
 
 import bannerData from "../data/bannerData";
 
@@ -66,6 +67,8 @@ export default function Home() {
           ))}
         </div>
       </div>
+
+      <Footer />
     </>
   );
 }
